@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">Portrait placeholder</title>
+  <desc id="desc">Original neutral portrait placeholder with academic profile lines.</desc>
+  <rect width="480" height="480" fill="#F1F4F2"/>
+  <circle cx="240" cy="174" r="78" fill="#D9DED8"/>
+  <path d="M112 390c20-72 70-108 128-108s108 36 128 108" fill="#D9DED8"/>
+  <path d="M88 76h304" stroke="#245B4F" stroke-width="10" stroke-linecap="round"/>
+  <path d="M116 426h248" stroke="#8A5A2B" stroke-width="8" stroke-linecap="round"/>
+  <path d="M144 112h192M144 136h152" stroke="#52615C" stroke-width="8" stroke-linecap="round" opacity="0.55"/>
+</svg>

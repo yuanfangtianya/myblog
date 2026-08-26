@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Academic monogram placeholder</title>
+  <desc id="desc">Original geometric book and initial mark for the academic website template.</desc>
+  <rect width="64" height="64" rx="12" fill="#245B4F"/>
+  <path d="M16 18h13c5 0 9 4 9 9v21c-2.4-2-5.5-3-9-3H16z" fill="#FFFFFF"/>
+  <path d="M48 18H35c-5 0-9 4-9 9v21c2.4-2 5.5-3 9-3h13z" fill="#F1F4F2"/>
+  <path d="M32 17v32" stroke="#8A5A2B" stroke-width="3" stroke-linecap="round"/>
+</svg>
