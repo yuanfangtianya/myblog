@@ -191,9 +191,11 @@ a {
 
 .portrait {
   display: block;
-  width: 100%;
-  aspect-ratio: 1;
+  width: min(100%, 280px);
+  aspect-ratio: 4 / 5;
+  margin: 0 auto;
   object-fit: cover;
+  object-position: center 35%;
   border: 1px solid var(--color-border);
   border-radius: var(--radius-control);
   background: var(--color-band);
